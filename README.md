@@ -12,17 +12,14 @@
 <center>
 
 # 📊 GitHub Stats:
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FForFachriza&theme=nord&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-</div>
 
-<br/>
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=68158429" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=68158429&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @FForFachriza" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=68158429&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FForFachriza&theme=nord&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</div>
-
-<br/>
 
 <!-- [![Discord Presence](https://lanyard.cnrad.dev/api/458236535595204611)](https://discord.com/users/458236535595204611)
   
