@@ -60,6 +60,20 @@ export function linkButton(t, { id, label }) {
     + text(label, { x: 47, y: 35, size: 20, fill: t.onSecondaryContainer, style: 'title' }));
 }
 
+export function views(t, { views: count }) {
+  const height = 88;
+  const value = count.toLocaleString('en');
+  const label = 'profile views';
+  const labelX = 98 + textWidth(value, 44, 'display') + 12;
+  const width = Math.round(labelX + textWidth(label, 23, 'title')) + 36;
+  return svg(width, height, `${value} ${label}`, `
+<path fill="${t.primaryContainer}" d="${rect(0, 0, width, height, height / 2)}"/>
+<path class="turn" fill="${t.primary}" d="${cookie(46, 44, 35, 8, 0.06)}"/>
+${icon('views', { x: 28, y: 26, size: 36, fill: t.onPrimary })}
+${text(value, { x: 98, y: 60, size: 44, fill: t.onPrimaryContainer, style: 'display' })}
+${text(label, { x: labelX, y: 60, size: 23, fill: t.onPrimaryContainer, style: 'title' })}`);
+}
+
 /** Month shapes share one scale: area is proportional to the count. */
 function monthSizes(months, available, gap) {
   const slot = 48;

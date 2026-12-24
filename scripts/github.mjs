@@ -32,6 +32,17 @@ async function request(url, options) {
   }
 }
 
+/**
+ * Profile views counted by komarev.com. Only requests from GitHub's image proxy
+ * add a view, so the 1px image in the README counts and this read does not.
+ */
+export async function fetchViews(login) {
+  const response = await request(`https://komarev.com/ghpvc/?username=${login.toLowerCase()}`);
+  const count = /<text[^>]*>([\d,]+)<\/text>/.exec(await response.text())?.[1];
+  if (!count) throw new Error('komarev.com answered without a view count');
+  return Number(count.replaceAll(',', ''));
+}
+
 /** First day of the month eleven months back, so the window always spans twelve calendar months. */
 function windowStart(today) {
   const [year, month] = today.split('-').map(Number);
