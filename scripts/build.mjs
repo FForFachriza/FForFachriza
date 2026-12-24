@@ -52,7 +52,7 @@ function replaceSection(markdown, name, content) {
 const pills = latest.map((pr, i) => {
   const alt = escapeXml(`${pr.title} (${pr.repository.nameWithOwner})`.replace(/\s+/g, ' '));
   const image = `generated/merged-${i + 1}`;
-  return `<a href="${pr.url}"><picture><source media="(prefers-color-scheme: dark)" srcset="${image}-dark.svg"><img src="${image}-light.svg" alt="${alt}" width="418"></picture></a>`;
+  return `<a href="${pr.url}"><picture><source media="(prefers-color-scheme: dark)" srcset="${image}-dark.svg"><img src="${image}-light.svg" alt="${alt}" width="408"></picture></a>`;
 });
 const mergedSection = pills.length ? `<p align="center">${pills.join(' ')}</p>` : 'No merged pull requests yet.';
 const updated = now.toLocaleDateString('en-GB', { timeZone: config.timezone, day: 'numeric', month: 'long', year: 'numeric' });
