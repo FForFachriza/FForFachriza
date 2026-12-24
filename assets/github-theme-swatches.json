@@ -1,0 +1,101 @@
+[
+  {
+    "name": "light",
+    "bg": "#ffffff",
+    "border": "#d1d9e0",
+    "lines": [
+      "#cf222e",
+      "#0a3069",
+      "#6639ba",
+      "#953800"
+    ]
+  },
+  {
+    "name": "light-high-contrast",
+    "bg": "#ffffff",
+    "border": "#454c54",
+    "lines": [
+      "#a0111f",
+      "#032563",
+      "#512598",
+      "#702c00"
+    ]
+  },
+  {
+    "name": "light-colorblind",
+    "bg": "#ffffff",
+    "border": "#d1d9e0",
+    "lines": [
+      "#bc4c00",
+      "#0a3069",
+      "#6639ba",
+      "#953800"
+    ]
+  },
+  {
+    "name": "light-tritanopia",
+    "bg": "#ffffff",
+    "border": "#d1d9e0",
+    "lines": [
+      "#cf222e",
+      "#0a3069",
+      "#6639ba",
+      "#a40e26"
+    ]
+  },
+  {
+    "name": "dark",
+    "bg": "#0d1117",
+    "border": "#3d444d",
+    "lines": [
+      "#ff7b72",
+      "#a5d6ff",
+      "#d2a8ff",
+      "#ffa657"
+    ]
+  },
+  {
+    "name": "dark-dimmed",
+    "bg": "#212830",
+    "border": "#3d444d",
+    "lines": [
+      "#f47067",
+      "#96d0ff",
+      "#dcbdfb",
+      "#f69d50"
+    ]
+  },
+  {
+    "name": "dark-high-contrast",
+    "bg": "#010409",
+    "border": "#b7bdc8",
+    "lines": [
+      "#ff9492",
+      "#addcff",
+      "#dbb7ff",
+      "#ffb757"
+    ]
+  },
+  {
+    "name": "dark-colorblind",
+    "bg": "#0d1117",
+    "border": "#3d444d",
+    "lines": [
+      "#f0883e",
+      "#a5d6ff",
+      "#d2a8ff",
+      "#ffa657"
+    ]
+  },
+  {
+    "name": "dark-tritanopia",
+    "bg": "#0d1117",
+    "border": "#3d444d",
+    "lines": [
+      "#ff7b72",
+      "#a5d6ff",
+      "#d2a8ff",
+      "#ffa198"
+    ]
+  }
+]

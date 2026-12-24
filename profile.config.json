@@ -1,0 +1,41 @@
+{
+  "login": "FForFachriza",
+  "seed": "#b5e61d",
+  "timezone": "Asia/Jakarta",
+  "name": ["Dimas", "Avrian", "Fachriza"],
+  "headline": ["Tech lead at Doscom", "Semarang, Indonesia"],
+  "links": [
+    { "id": "portfolio", "label": "Portfolio" },
+    { "id": "email", "label": "Email" },
+    { "id": "linkedin", "label": "LinkedIn" },
+    { "id": "instagram", "label": "Instagram" }
+  ],
+  "projects": {
+    "home-screen": {
+      "title": "Home Screen",
+      "description": "A clock that moves to the empty side of your wallpaper."
+    },
+    "online-wallpapers": {
+      "title": "Online Wallpapers",
+      "description": "Five wallpaper sites in one Dux Shell side panel."
+    },
+    "github-theme": {
+      "title": "GitHub Theme",
+      "description": "GitHub's nine colour themes, generated for OpenIDEA."
+    }
+  },
+  "stack": [
+    { "name": "TypeScript", "now": true },
+    { "name": "Rust", "now": true },
+    { "name": "Svelte", "now": true },
+    { "name": "QML", "now": true },
+    { "name": "Next.js" },
+    { "name": "React" },
+    { "name": "Tailwind CSS" },
+    { "name": "Tauri" },
+    { "name": "Elysia" },
+    { "name": "Prisma" },
+    { "name": "MySQL" },
+    { "name": "Bun" }
+  ]
+}
