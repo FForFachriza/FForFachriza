@@ -18,6 +18,10 @@ export function text(value, { x, y, size, fill, style = 'body', anchor = 'start'
   return `<path fill="${fill}" d="${FONTS[style].getPath(value, left, y, size).toPathData(1)}"/>`;
 }
 
+/** Drops characters the bundled fonts cannot draw, such as emoji in a pull request title. */
+export const drawable = (value) =>
+  [...value].filter((c) => FONTS.body.charToGlyphIndex(c) !== 0).join('').replace(/\s+/g, ' ').trim();
+
 export function wrap(value, size, maxWidth, style = 'body') {
   const lines = [];
   for (const word of value.split(/\s+/)) {
@@ -26,6 +30,21 @@ export function wrap(value, size, maxWidth, style = 'body') {
     else lines.push(word);
   }
   return lines;
+}
+
+/** Wraps to at most `limit` lines and ends a cut text with an ellipsis. */
+export function clamp(value, size, maxWidth, limit, style = 'body') {
+  const lines = wrap(value, size, maxWidth, style);
+  const kept = lines.slice(0, limit).map((line) => fit(line, size, maxWidth, style));
+  if (lines.length > limit && !kept[limit - 1].endsWith('…')) kept[limit - 1] = fit(`${kept[limit - 1]}…`, size, maxWidth, style);
+  return kept;
+}
+
+function fit(line, size, maxWidth, style) {
+  if (textWidth(line, size, style) <= maxWidth) return line;
+  let cut = line.replace(/…$/, '');
+  while (cut && textWidth(`${cut}…`, size, style) > maxWidth) cut = cut.slice(0, -1);
+  return `${cut.trimEnd()}…`;
 }
 
 export function paragraph(value, { x, y, size, fill, width, lineHeight = 1.3, style = 'body' }) {
@@ -62,7 +81,7 @@ export function rect(x, y, width, height, radii) {
     + `H${x + bl}a${bl} ${bl} 0 0 1 ${-bl} ${-bl}V${y + tl}a${tl} ${tl} 0 0 1 ${tl} ${-tl}Z`;
 }
 
-const escapeXml = (value) => value.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+export const escapeXml = (value) => value.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 // Entrances play once and end on the drawn state, so a viewer that ignores CSS
 // still shows the finished card.

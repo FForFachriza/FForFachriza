@@ -2,22 +2,16 @@
 
 <p align="center"><a href="https://fforfachriza.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-portfolio-dark.svg"><img src="generated/link-portfolio-light.svg" alt="Portfolio"></picture></a> <a href="mailto:dimasavrian346@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-email-dark.svg"><img src="generated/link-email-light.svg" alt="Email"></picture></a> <a href="https://www.linkedin.com/in/dimas-avrian-fachriza-aa1ab9279"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-linkedin-dark.svg"><img src="generated/link-linkedin-light.svg" alt="LinkedIn"></picture></a> <a href="https://instagram.com/fforfachriza"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-instagram-dark.svg"><img src="generated/link-instagram-light.svg" alt="Instagram"></picture></a></p>
 
-<p align="center">I build web and desktop apps, mostly in TypeScript and lately in Rust. At Doscom, the open source community at Universitas Dian Nuswantoro, I lead the tech side.</p>
-
 ## Activity
 
 <p align="center"><a href="https://github.com/FForFachriza?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/activity-dark.svg"><img src="generated/activity-light.svg" alt="Contributions per month over the last twelve months" width="840"></picture></a></p>
 
 <p align="center"><a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFForFachriza+-user%3AFForFachriza&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-dark.svg"><img src="generated/merged-light.svg" alt="Pull requests merged into repositories owned by other people" width="418"></picture></a> <a href="https://github.com/FForFachriza?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/languages-dark.svg"><img src="generated/languages-light.svg" alt="Public repositories by main language" width="418"></picture></a></p>
 
-Last merged elsewhere:
+### Recently merged
 
 <!-- merged:start -->
-- [Update fforfachriza.github-theme to 0.2.0](https://github.com/l0ng-ai/openidea-plugins/pull/1009) in l0ng-ai/openidea-plugins
-- [fix\(lsp\): report ignored files found during directory discovery](https://github.com/l0ng-ai/openidea/pull/9633) in l0ng-ai/openidea
-- [fix\(lsp\): send git-ignored files to language servers](https://github.com/l0ng-ai/openidea/pull/9588) in l0ng-ai/openidea
-- [Add fforfachriza.github-theme](https://github.com/l0ng-ai/openidea-plugins/pull/391) in l0ng-ai/openidea-plugins
-- [fix\(editor\): keep color swatches while typing so the gutter doesn't shift](https://github.com/l0ng-ai/openidea/pull/6519) in l0ng-ai/openidea
+<p align="center"><a href="https://github.com/l0ng-ai/openidea-plugins/pull/1009"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-1-dark.svg"><img src="generated/merged-1-light.svg" alt="Update fforfachriza.github-theme to 0.2.0 (l0ng-ai/openidea-plugins)" width="418"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/9633"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-2-dark.svg"><img src="generated/merged-2-light.svg" alt="fix(lsp): report ignored files found during directory discovery (l0ng-ai/openidea)" width="418"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/9588"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-3-dark.svg"><img src="generated/merged-3-light.svg" alt="fix(lsp): send git-ignored files to language servers (l0ng-ai/openidea)" width="418"></picture></a> <a href="https://github.com/l0ng-ai/openidea-plugins/pull/391"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-4-dark.svg"><img src="generated/merged-4-light.svg" alt="Add fforfachriza.github-theme (l0ng-ai/openidea-plugins)" width="418"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/6519"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-5-dark.svg"><img src="generated/merged-5-light.svg" alt="fix(editor): keep color swatches while typing so the gutter doesn't shift (l0ng-ai/openidea)" width="418"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/6477"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-6-dark.svg"><img src="generated/merged-6-light.svg" alt="perf(editor): prune huge completion lists before mapping (l0ng-ai/openidea)" width="418"></picture></a></p>
 <!-- merged:end -->
 
 ## Projects

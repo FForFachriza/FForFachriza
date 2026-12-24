@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { cookie, paragraph, rect, svg, text, textWidth } from './draw.mjs';
+import { clamp, cookie, drawable, paragraph, rect, svg, text, textWidth } from './draw.mjs';
 
 const WIDE = 840;
 const HALF = 416;
@@ -114,6 +114,23 @@ export function merged(t, { profile }) {
 ${text(count, { x: 122, y: 120 + size * 0.36, size, fill: t.onTertiary, style: 'display', anchor: 'middle' })}
 ${text('merged pull requests', { x: 32, y: 262, size: 28, fill: t.onTertiaryContainer, style: 'title' })}
 ${text(`in ${profile.mergedRepositories} repos that aren't mine`, { x: 32, y: 298, size: 24, fill: t.onTertiaryContainer })}`);
+}
+
+/** One merged pull request. "fix(lsp): send files" reads as "Send files", with "fix" next to the repo name. */
+export function mergedPill(t, { pr }) {
+  const [height, left, maxWidth] = [112, 106, 278];
+  const [, type, subject] = /^(?:(\w+)(?:\([^)]*\))?!?:\s+)?(.*)$/s.exec(pr.title.trim());
+  const repo = pr.repository.nameWithOwner.split('/')[1];
+  const title = drawable(subject) || `Pull request in ${repo}`;
+  const lines = clamp(title[0].toUpperCase() + title.slice(1), 20, maxWidth, 2, 'title');
+  const [meta] = clamp(type ? `${repo} \u00b7 ${type.toLowerCase()}` : repo, 18, maxWidth, 1);
+  const top = height / 2 - (lines.length * 25 + 23) / 2;
+  return svg(HALF, height, `${pr.title} (${pr.repository.nameWithOwner})`, `
+<path fill="${t.surfaceContainerHigh}" d="${rect(0, 0, HALF, height, height / 2)}"/>
+<path class="turn" fill="${t.primary}" d="${cookie(56, 56, 39, 8, 0.06)}"/>
+${icon('merge', { x: 36, y: 36, size: 40, fill: t.onPrimary })}
+${lines.map((line, i) => text(line, { x: left, y: top + 18 + i * 25, size: 20, fill: t.onSurface, style: 'title' })).join('')}
+${text(meta, { x: left, y: top + lines.length * 25 + 17, size: 18, fill: t.onSurfaceVariant })}`);
 }
 
 export function languages(t, { profile }) {
