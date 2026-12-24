@@ -54,10 +54,10 @@ ${chipRow.join('')}`);
 
 export function linkButton(t, { id, label }) {
   const height = 56;
-  const width = Math.round(textWidth(label, 21, 'title')) + 82;
+  const width = Math.round(textWidth(label, 20, 'title')) + 66;
   return svg(width, height, label, `<path fill="${t.secondaryContainer}" d="${rect(0, 0, width, height, height / 2)}"/>`
-    + icon(id, { x: 21, y: 16, size: 24, fill: t.onSecondaryContainer })
-    + text(label, { x: 55, y: 35.5, size: 21, fill: t.onSecondaryContainer, style: 'title' }));
+    + icon(id, { x: 17, y: 17, size: 22, fill: t.onSecondaryContainer })
+    + text(label, { x: 47, y: 35, size: 20, fill: t.onSecondaryContainer, style: 'title' }));
 }
 
 /** Month shapes share one scale: area is proportional to the count. */
