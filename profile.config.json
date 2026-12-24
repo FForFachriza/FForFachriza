@@ -2,8 +2,15 @@
   "login": "FForFachriza",
   "seed": "#b5e61d",
   "timezone": "Asia/Jakarta",
-  "name": ["Dimas", "Avrian", "Fachriza"],
-  "headline": ["Tech lead at Doscom", "Semarang, Indonesia"],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "fforfachriza",
+    "tagline": "I build interfaces and small useful tools.",
+    "chips": [
+      { "icon": "location", "label": "Semarang" },
+      { "icon": "code", "label": "TypeScript · Rust" }
+    ]
+  },
   "links": [
     { "id": "portfolio", "label": "Portfolio" },
     { "id": "email", "label": "Email" },

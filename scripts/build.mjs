@@ -26,8 +26,7 @@ for (const mode of ['light', 'dark']) {
   save('online-wallpapers', cards.onlineWallpapers(theme, context));
   save('github-theme', cards.githubTheme(theme, context));
   save('stack', cards.stack(theme, context));
-  config.links.forEach(({ id, label }, index) =>
-    save(`link-${id}`, cards.linkButton(theme, { label, index, count: config.links.length })));
+  for (const link of config.links) save(`link-${link.id}`, cards.linkButton(theme, link));
 }
 
 function replaceSection(markdown, name, content) {

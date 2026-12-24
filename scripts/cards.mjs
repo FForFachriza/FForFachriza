@@ -8,27 +8,56 @@ const asset = (name) => readFileSync(new URL(`../assets/${name}`, import.meta.ur
 const jpeg = (name) => `data:image/jpeg;base64,${asset(name).toString('base64')}`;
 const plural = (count, noun) => `${count} ${noun}${count === 1 ? '' : 's'}`;
 
-export function hero(t, { config, profile }) {
-  const height = 440;
-  const [cx, cy, r] = [650, 198, 158];
-  return svg(WIDE, height, `${config.name.join(' ')}. ${config.headline.join(', ')}.`, `
-<defs><clipPath id="avatar"><path class="turn" d="${cookie(cx, cy, r, 12, 0.05)}"/></clipPath></defs>
-<path fill="${t.primaryContainer}" d="${rect(0, 0, WIDE, height, 56)}"/>
-<path class="turn" fill="${t.tertiaryContainer}" d="${cookie(cx + 90, cy + 126, 86, 4, 0.13, -Math.PI / 4)}"/>
-<image href="${profile.avatar}" x="${cx - r}" y="${cy - r}" width="${r * 2}" height="${r * 2}" clip-path="url(#avatar)"/>
-${config.name.map((line, i) => text(line, { x: 44, y: 120 + i * 86, size: 90, fill: t.onPrimaryContainer, style: 'display' })).join('')}
-${config.headline.map((line, i) => text(line, { x: 48, y: 366 + i * 38, size: 29, fill: t.onPrimaryContainer, style: 'title' })).join('')}`);
+const icons = JSON.parse(asset('icons.json'));
+
+function icon(name, { x, y, size, fill }) {
+  const { origin, size: box, path } = icons[name];
+  const scale = size / box;
+  return `<path fill="${fill}" transform="translate(${x - origin[0] * scale} ${y - origin[1] * scale}) scale(${scale})" d="${path}"/>`;
 }
 
-/** One segment of a connected button group: outer corners full, inner corners small. */
-export function linkButton(t, { label, index, count }) {
-  const height = 60;
-  const width = Math.round(textWidth(label, 22, 'title')) + 60;
-  const left = index === 0 ? height / 2 : 12;
-  const right = index === count - 1 ? height / 2 : 12;
-  const [fill, ink] = index === 0 ? [t.primary, t.onPrimary] : [t.secondaryContainer, t.onSecondaryContainer];
-  return svg(width, height, label, `<path fill="${fill}" d="${rect(0, 0, width, height, [left, right, right, left])}"/>`
-    + text(label, { x: width / 2, y: 38, size: 22, fill: ink, style: 'title', anchor: 'middle' }));
+export function hero(t, { config, profile }) {
+  const { greeting, name, tagline, chips } = config.hero;
+  const height = 340;
+  const [cx, cy, r] = [158, height / 2, 112];
+  const x = 306;
+
+  let chipX = x;
+  const chipRow = chips.map(({ icon: glyph, label }) => {
+    const [size, chipHeight] = [21, 46];
+    const width = Math.round(textWidth(label, size, 'title')) + 60;
+    const chip = `<path fill="${t.secondaryContainer}" d="${rect(chipX, 248, width, chipHeight, 14)}"/>`
+      + icon(glyph, { x: chipX + 13, y: 260, size: 22, fill: t.onSecondaryContainer })
+      + text(label, { x: chipX + 42, y: 278, size, fill: t.onSecondaryContainer, style: 'title' });
+    chipX += width + 10;
+    return chip;
+  });
+
+  return svg(WIDE, height, `${greeting} ${name}. ${tagline} ${chips.map((c) => c.label).join(', ')}.`, `
+<defs>
+<clipPath id="card"><path d="${rect(0, 0, WIDE, height, 44)}"/></clipPath>
+<clipPath id="avatar"><path class="turn" d="${cookie(cx, cy, r, 8, 0.05)}"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<path fill="${t.surfaceContainer}" d="${rect(0, 0, WIDE, height, 0)}"/>
+<path class="turn" fill="${t.primaryContainer}" d="${cookie(796, 10, 118, 7, 0.14, 0.3)}"/>
+<path class="turn" fill="${t.tertiaryContainer}" d="${cookie(744, 338, 70, 5, 0.17)}"/>
+<path class="turn" fill="${t.secondaryContainer}" d="${cookie(822, 238, 38, 9, 0.06)}"/>
+</g>
+<path class="turn" fill="${t.primary}" d="${cookie(cx, cy, r + 8, 8, 0.06, -Math.PI / 2 + Math.PI / 8)}"/>
+<image href="${profile.avatar}" x="${cx - r}" y="${cy - r}" width="${r * 2}" height="${r * 2}" clip-path="url(#avatar)"/>
+${text(greeting, { x: x + 2, y: 84, size: 30, fill: t.onSurfaceVariant })}
+${text(name, { x, y: 152, size: 63, fill: t.onSurface, style: 'display' })}
+${text(tagline, { x: x + 2, y: 204, size: 25, fill: t.onSurfaceVariant })}
+${chipRow.join('')}`);
+}
+
+export function linkButton(t, { id, label }) {
+  const height = 56;
+  const width = Math.round(textWidth(label, 21, 'title')) + 82;
+  return svg(width, height, label, `<path fill="${t.secondaryContainer}" d="${rect(0, 0, width, height, height / 2)}"/>`
+    + icon(id, { x: 21, y: 16, size: 24, fill: t.onSecondaryContainer })
+    + text(label, { x: 55, y: 35.5, size: 21, fill: t.onSecondaryContainer, style: 'title' }));
 }
 
 /** Month shapes share one scale: area is proportional to the count. */
