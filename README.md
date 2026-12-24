@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://fforfachriza.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-portfolio-dark.971c5cd7.svg"><img src="generated/link-portfolio-light.2f91f795.svg" alt="Portfolio"></picture></a> <a href="mailto:dimasavrian346@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-email-dark.a1a5dc29.svg"><img src="generated/link-email-light.520386ea.svg" alt="Email"></picture></a> <a href="https://www.linkedin.com/in/dimas-avrian-fachriza-aa1ab9279"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-linkedin-dark.cbbce810.svg"><img src="generated/link-linkedin-light.5313aee3.svg" alt="LinkedIn"></picture></a> <a href="https://instagram.com/fforfachriza"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-instagram-dark.964f293a.svg"><img src="generated/link-instagram-light.3340fd15.svg" alt="Instagram"></picture></a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/views-dark.4ca58171.svg"><img src="generated/views-light.5df136a7.svg" alt="4,339 profile views"></picture><picture><img src="https://komarev.com/ghpvc/?username=fforfachriza&style=pixel" alt="" width="1" height="1"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/views-dark.7ce23609.svg"><img src="generated/views-light.c58323e5.svg" alt="4,349 profile views"></picture><picture><img src="https://komarev.com/ghpvc/?username=fforfachriza&style=pixel" alt="" width="1" height="1"></picture></p>
 
 ## Activity
 
@@ -28,4 +28,4 @@
 
 <p align="center">The green ones are what I use now.</p>
 
-<p align="center"><sub>Numbers refresh nightly through <a href=".github/workflows/profile.yml">GitHub Actions</a>. Last run: <!-- updated:start -->24 December 2026<!-- updated:end -->. Profile views are counted by <a href="https://github.com/antonkomarev/github-profile-views-counter">komarev.com</a>.</sub></p>
+<p align="center"><sub>Numbers refresh nightly through <a href=".github/workflows/profile.yml">GitHub Actions</a>. Last run: <!-- updated:start -->25 December 2026<!-- updated:end -->. Profile views are counted by <a href="https://github.com/antonkomarev/github-profile-views-counter">komarev.com</a>.</sub></p>
