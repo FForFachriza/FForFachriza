@@ -4,7 +4,7 @@
 
 ## Activity
 
-<p align="center"><a href="https://github.com/FForFachriza?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/activity-dark.2234692d.svg"><img src="generated/activity-light.bd89d9df.svg" alt="Contributions per month over the last twelve months" width="820"></picture></a></p>
+<p align="center"><a href="https://github.com/FForFachriza?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/activity-dark.3187a840.svg"><img src="generated/activity-light.e2ab77c7.svg" alt="Contributions per month over the last twelve months" width="820"></picture></a></p>
 
 <p align="center"><a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFForFachriza+-user%3AFForFachriza&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-dark.94eafbc5.svg"><img src="generated/merged-light.14f5482f.svg" alt="Pull requests merged into repositories owned by other people" width="408"></picture></a> <a href="https://github.com/FForFachriza?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/languages-dark.9bc9a65f.svg"><img src="generated/languages-light.0c183510.svg" alt="Public repositories by main language" width="408"></picture></a></p>
 
