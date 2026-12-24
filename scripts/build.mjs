@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import * as cards from './cards.mjs';
 import { escapeXml } from './draw.mjs';
@@ -18,9 +19,18 @@ const latest = profile.merged.slice(0, 6);
 const output = new URL('generated/', root);
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output);
+
+// GitHub caches images by path and drops query strings, so the content hash goes
+// in the file name. Otherwise a new README shows the previous cards for a while.
+const files = new Map();
 for (const mode of ['light', 'dark']) {
   const theme = createTheme(config.seed, mode === 'dark');
-  const save = (name, content) => writeFileSync(new URL(`${name}-${mode}.svg`, output), content);
+  const save = (name, content) => {
+    const hash = createHash('sha256').update(content).digest('hex').slice(0, 8);
+    const file = `${name}-${mode}.${hash}.svg`;
+    writeFileSync(new URL(file, output), content);
+    files.set(`${name}-${mode}`, file);
+  };
   save('hero', cards.hero(theme, context));
   save('activity', cards.activity(theme, context));
   save('merged', cards.merged(theme, context));
@@ -51,6 +61,10 @@ const readme = new URL('README.md', root);
 let markdown = readFileSync(readme, 'utf8');
 markdown = replaceSection(markdown, 'merged', `\n${mergedSection}\n`);
 markdown = replaceSection(markdown, 'updated', updated);
+markdown = markdown.replace(/generated\/([\w-]+-(?:light|dark))(?:\.[0-9a-f]{8})?\.svg/g, (_, name) => {
+  if (!files.has(name)) throw new Error(`README.md uses generated/${name}.svg, which no card produces`);
+  return `generated/${files.get(name)}`;
+});
 writeFileSync(readme, markdown);
 
 console.log(`${profile.contributions} contributions, ${profile.mergedCount} merged pull requests, updated ${updated}`);
