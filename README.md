@@ -1,29 +1,29 @@
-# 💫 About Me:
-<p align="center">
-  <img src="https://github.com/FForFachriza/FForFachriza/assets/68158429/a767aecb-af5a-4b69-b2e0-a4a7817bb2d7"/>
-</p>
-🌱 I’m currently learning Javascript Framework especially NextJS, React and Prisma<br>👨‍💻 All of my projects are available at my Github<br> 📫 How to reach me <strong>dimasavrian346@gmail.com</strong>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/hero-dark.f79251bf.svg"><img src="generated/hero-light.286b6575.svg" alt="Hi, I'm fforfachriza. I build interfaces and small useful tools. Semarang. TypeScript and Rust." width="820"></picture></p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/dimasavrian.fachriza) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/fforfachriza) 
+<p align="center"><a href="https://fforfachriza.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-portfolio-dark.971c5cd7.svg"><img src="generated/link-portfolio-light.2f91f795.svg" alt="Portfolio"></picture></a> <a href="mailto:dimasavrian346@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-email-dark.a1a5dc29.svg"><img src="generated/link-email-light.520386ea.svg" alt="Email"></picture></a> <a href="https://www.linkedin.com/in/dimas-avrian-fachriza-aa1ab9279"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-linkedin-dark.cbbce810.svg"><img src="generated/link-linkedin-light.5313aee3.svg" alt="LinkedIn"></picture></a> <a href="https://instagram.com/fforfachriza"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-instagram-dark.964f293a.svg"><img src="generated/link-instagram-light.3340fd15.svg" alt="Instagram"></picture></a></p>
 
-# 💻 Tech Stack:
-![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-<center>
+## Activity
 
-# 📊 GitHub Stats:
+<p align="center"><a href="https://github.com/FForFachriza?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/activity-dark.2234692d.svg"><img src="generated/activity-light.bd89d9df.svg" alt="Contributions per month over the last twelve months" width="820"></picture></a></p>
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=68158429" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=68158429&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @FForFachriza" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=68158429&image_size=auto&color_scheme=light" width="771" height="auto">
-  </picture>
-</a>
+<p align="center"><a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFForFachriza+-user%3AFForFachriza&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-dark.94eafbc5.svg"><img src="generated/merged-light.14f5482f.svg" alt="Pull requests merged into repositories owned by other people" width="408"></picture></a> <a href="https://github.com/FForFachriza?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/languages-dark.9bc9a65f.svg"><img src="generated/languages-light.0c183510.svg" alt="Public repositories by main language" width="408"></picture></a></p>
 
+### Recently merged
 
-<!-- [![Discord Presence](https://lanyard.cnrad.dev/api/458236535595204611)](https://discord.com/users/458236535595204611)
-  
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=ijmi5i3si5rvfkus29gx3sfcd&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true)](https://spotify-github-profile.vercel.app/api/view?uid=ijmi5i3si5rvfkus29gx3sfcd&redirect=true)
- -->
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=fforfachriza&label=Profile%20views&color=0e75b6&style=flat" alt="fforfachriza" /> </p>
+<!-- merged:start -->
+<p align="center"><a href="https://github.com/l0ng-ai/openidea-plugins/pull/1009"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-1-dark.f31d249e.svg"><img src="generated/merged-1-light.d3feb440.svg" alt="Update fforfachriza.github-theme to 0.2.0 (l0ng-ai/openidea-plugins)" width="408"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/9633"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-2-dark.f18f2d88.svg"><img src="generated/merged-2-light.7c77f2b2.svg" alt="fix(lsp): report ignored files found during directory discovery (l0ng-ai/openidea)" width="408"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/9588"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-3-dark.01169a94.svg"><img src="generated/merged-3-light.f726395c.svg" alt="fix(lsp): send git-ignored files to language servers (l0ng-ai/openidea)" width="408"></picture></a> <a href="https://github.com/l0ng-ai/openidea-plugins/pull/391"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-4-dark.fc1da8e2.svg"><img src="generated/merged-4-light.692fa9f2.svg" alt="Add fforfachriza.github-theme (l0ng-ai/openidea-plugins)" width="408"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/6519"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-5-dark.7b17128c.svg"><img src="generated/merged-5-light.7a639b85.svg" alt="fix(editor): keep color swatches while typing so the gutter doesn't shift (l0ng-ai/openidea)" width="408"></picture></a> <a href="https://github.com/l0ng-ai/openidea/pull/6477"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-6-dark.e0e6e839.svg"><img src="generated/merged-6-light.4601af60.svg" alt="perf(editor): prune huge completion lists before mapping (l0ng-ai/openidea)" width="408"></picture></a></p>
+<!-- merged:end -->
 
+## Projects
+
+<p align="center"><a href="https://github.com/FForFachriza/dms-plugins/tree/main/homeScreen"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/home-screen-dark.87b7a2c7.svg"><img src="generated/home-screen-light.ba511d83.svg" alt="Home Screen, a Dux Shell clock that moves to the empty side of your wallpaper" width="820"></picture></a></p>
+
+<p align="center"><a href="https://github.com/FForFachriza/dms-plugins/tree/main/onlineWallpapers"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/online-wallpapers-dark.28db4569.svg"><img src="generated/online-wallpapers-light.2b025c94.svg" alt="Online Wallpapers, five wallpaper sites in one Dux Shell side panel" width="408"></picture></a> <a href="https://github.com/FForFachriza/openidea-github-theme"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/github-theme-dark.b767475c.svg"><img src="generated/github-theme-light.496d12ed.svg" alt="GitHub Theme, nine GitHub colour themes for OpenIDEA" width="408"></picture></a></p>
+
+## Tools
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/stack-dark.e06ef728.svg"><img src="generated/stack-light.b0f7ff36.svg" alt="In use now: TypeScript, Rust, Svelte, QML. Also: Next.js, React, Tailwind CSS, Tauri, Elysia, Prisma, MySQL, Bun." width="820"></picture></p>
+
+<p align="center">The green ones are what I use now.</p>
+
+<p align="center"><sub>Numbers refresh nightly through <a href=".github/workflows/profile.yml">GitHub Actions</a>. Last run: <!-- updated:start -->24 December 2026<!-- updated:end -->.</sub></p>

@@ -1,0 +1,48 @@
+name: Refresh profile
+
+on:
+  schedule:
+    # 00:23, away from the start of the hour when scheduled runs get delayed.
+    - cron: '23 0 * * *'
+      timezone: 'Asia/Jakarta'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile.config.json'
+      - 'package-lock.json'
+      - 'assets/**'
+      - 'scripts/**'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # The run date in the README changes daily. That commit also keeps GitHub
+      # from disabling the schedule after 60 days without activity.
+      - name: Commit the new cards
+        run: |
+          git add README.md generated
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh profile cards'
+          git pull --rebase
+          git push
