@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://fforfachriza.my.id"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-portfolio-dark.971c5cd7.svg"><img src="generated/link-portfolio-light.2f91f795.svg" alt="Portfolio"></picture></a> <a href="mailto:dimasavrian346@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-email-dark.a1a5dc29.svg"><img src="generated/link-email-light.520386ea.svg" alt="Email"></picture></a> <a href="https://www.linkedin.com/in/dimas-avrian-fachriza-aa1ab9279"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-linkedin-dark.cbbce810.svg"><img src="generated/link-linkedin-light.5313aee3.svg" alt="LinkedIn"></picture></a> <a href="https://instagram.com/fforfachriza"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/link-instagram-dark.964f293a.svg"><img src="generated/link-instagram-light.3340fd15.svg" alt="Instagram"></picture></a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/views-dark.4aff80a8.svg"><img src="generated/views-light.78c7dae4.svg" alt="4,374 profile views"></picture><picture><img src="https://komarev.com/ghpvc/?username=fforfachriza&style=pixel" alt="" width="1" height="1"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/views-dark.aeb6d186.svg"><img src="generated/views-light.8918305d.svg" alt="4,384 profile views"></picture><picture><img src="https://komarev.com/ghpvc/?username=fforfachriza&style=pixel" alt="" width="1" height="1"></picture></p>
 
 ## Activity
 
-<p align="center"><a href="https://github.com/FForFachriza?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/activity-dark.5da50922.svg"><img src="generated/activity-light.1e4f894e.svg" alt="Contributions per month over the last twelve months" width="820"></picture></a></p>
+<p align="center"><a href="https://github.com/FForFachriza?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/activity-dark.2f9df686.svg"><img src="generated/activity-light.4536b8e8.svg" alt="Contributions per month over the last twelve months" width="820"></picture></a></p>
 
 <p align="center"><a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFForFachriza+-user%3AFForFachriza&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/merged-dark.b2b5ad78.svg"><img src="generated/merged-light.0d73d3ae.svg" alt="Pull requests merged into repositories owned by other people" width="408"></picture></a> <a href="https://github.com/FForFachriza?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="generated/languages-dark.aaf7677c.svg"><img src="generated/languages-light.721fa49d.svg" alt="Public repositories by main language" width="408"></picture></a></p>
 
@@ -28,4 +28,4 @@
 
 <p align="center">The green ones are what I use now.</p>
 
-<p align="center"><sub>Numbers refresh nightly through <a href=".github/workflows/profile.yml">GitHub Actions</a>. Last run: <!-- updated:start -->28 December 2026<!-- updated:end -->. Profile views are counted by <a href="https://github.com/antonkomarev/github-profile-views-counter">komarev.com</a>.</sub></p>
+<p align="center"><sub>Numbers refresh nightly through <a href=".github/workflows/profile.yml">GitHub Actions</a>. Last run: <!-- updated:start -->29 December 2026<!-- updated:end -->. Profile views are counted by <a href="https://github.com/antonkomarev/github-profile-views-counter">komarev.com</a>.</sub></p>
